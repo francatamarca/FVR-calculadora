@@ -1,7 +1,7 @@
 /* ── DESCRIPCIONES OFICIALES NCM (8 dígitos) ────────────────
    GENERADO por scripts/update-tariff-base.mjs — NO editar a mano.
    SOLO SERVIDOR (funciones /api/*): el cliente nunca importa este módulo.
-   Fuente: nomenclador ARCA 2026-11-30 (español, encabezado de partida
+   Fuente: nomenclador ARCA 2026-12-02 (español, encabezado de partida
    + niveles intermedios y descripción de la apertura única SIM). */
 
 export const NCM_DESC = {
@@ -3935,6 +3935,7 @@ export const NCM_DESC = {
 "39041020":"Obtenido por proceso de emulsi?n — Poli(cloruro de vinilo) sin mezclar con otras sustancias — POLÍMEROS DE CLORURO DE VINILO O DE OTRAS OLE- FINAS HALOGENADAS, EN FORMAS PRIMARIAS.",
 "39041090":"Los dem?s — Poli(cloruro de vinilo) sin mezclar con otras sustancias — POLÍMEROS DE CLORURO DE VINILO O DE OTRAS OLE- FINAS HALOGENADAS, EN FORMAS PRIMARIAS.",
 "39042100":"Sin plastificar — Los demás poli(cloruro de vinilo): — POLÍMEROS DE CLORURO DE VINILO O DE OTRAS OLE- FINAS HALOGENADAS, EN FORMAS PRIMARIAS.",
+"39042200":"Plastificados — Los demás poli(cloruro de vinilo): — POLÍMEROS DE CLORURO DE VINILO O DE OTRAS OLE- FINAS HALOGENADAS, EN FORMAS PRIMARIAS.",
 "39043000":"Copol?meros de cloruro de vinilo y acetato de vinilo — POLÍMEROS DE CLORURO DE VINILO O DE OTRAS OLE- FINAS HALOGENADAS, EN FORMAS PRIMARIAS.",
 "39044010":"Con acetato de vinilo, con un ?cido dib?sico o alcohol vin?lico, en las formas previstas en la Nota 6 b) de este Cap?tulo — Los demás copolímeros de cloruro de vinilo — POLÍMEROS DE CLORURO DE VINILO O DE OTRAS OLE- FINAS HALOGENADAS, EN FORMAS PRIMARIAS.",
 "39044090":"Los dem?s — Los demás copolímeros de cloruro de vinilo — POLÍMEROS DE CLORURO DE VINILO O DE OTRAS OLE- FINAS HALOGENADAS, EN FORMAS PRIMARIAS.",
@@ -10511,9 +10512,9 @@ export const NCM_DESC = {
 };
 
 export const NCM_DESC_META = {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "source": "Arancel Integrado ARCA (nomenclador SIM)",
-  "positions": 10503,
-  "downloadedAt": "2026-11-30T23:23:09.449Z",
-  "checksum": "f8035c490b43f7c7a4e2d6052ef8e1eb7105fd1fd0201cfc6b01af148f638189"
+  "positions": 10504,
+  "downloadedAt": "2026-12-02T07:58:07.365Z",
+  "checksum": "fcaeb51f36918a269e75b709eb14df71ce278ae39cfaaa29617d0cbfda860118"
 };

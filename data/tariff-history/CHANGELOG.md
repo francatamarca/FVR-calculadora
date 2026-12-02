@@ -130,3 +130,8 @@ Nota de revisión del parser: las 96 entradas excluidas en la última regeneraci
 - Posiciones: 10503 (+0 / −0)
 - Aranceles modificados: 0
 - Checksum: f8035c490b43f7c7a4e2d6052ef8e1eb7105fd1fd0201cfc6b01af148f638189
+
+## 2026-12-02 (corrida 2026-12-02T07:58:07.365Z)
+- Posiciones: 10504 (+1 / −0)
+- Aranceles modificados: 0
+- Checksum: fcaeb51f36918a269e75b709eb14df71ce278ae39cfaaa29617d0cbfda860118

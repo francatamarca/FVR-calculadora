@@ -1019,7 +1019,7 @@ const CalculatorForm = ({ settings, onCalculate, onAdminClick, dolar, dolarErr, 
         <p>Francisco Vega · francisco@fvrlogistica.com · +54 9 3883372745</p>
         <div style={{ display:"flex", justifyContent:"center", gap:20, marginTop:8 }}>
           <a href="https://www.fvrlogistica.com.ar" target="_blank" rel="noreferrer" style={{ color:"#18548a" }}>🌐 fvrlogistica.com.ar</a>
-          <a href="https://linktr.ee/FVRcomex" target="_blank" rel="noreferrer" style={{ color:"#18548a" }}>🔗 Linktree</a>
+          <a href="https://linktr.ee/fvrlogistica" target="_blank" rel="noreferrer" style={{ color:"#18548a" }}>🔗 Linktree</a>
         </div>
         {TARIFF_META.baseDate && (
           <p style={{ fontSize:11, color:"#b0bccb", marginTop:10 }}>

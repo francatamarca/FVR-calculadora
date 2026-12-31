@@ -1,7 +1,7 @@
 /* ── DESCRIPCIONES OFICIALES NCM (8 dígitos) ────────────────
    GENERADO por scripts/update-tariff-base.mjs — NO editar a mano.
    SOLO SERVIDOR (funciones /api/*): el cliente nunca importa este módulo.
-   Fuente: nomenclador ARCA 2026-12-30 (español, encabezado de partida
+   Fuente: nomenclador ARCA 2026-12-31 (español, encabezado de partida
    + niveles intermedios y descripción de la apertura única SIM). */
 
 export const NCM_DESC = {
@@ -10515,9 +10515,9 @@ export const NCM_DESC = {
 };
 
 export const NCM_DESC_META = {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "Arancel Integrado ARCA (nomenclador SIM)",
   "positions": 10507,
-  "downloadedAt": "2026-12-30T17:39:56.676Z",
-  "checksum": "dd7e1dee96198e3e49c3108a7137119bd52b840333c3c5b22cdbd7c9a0925163"
+  "downloadedAt": "2026-12-31T17:52:25.242Z",
+  "checksum": "24ef321d0a07339657e5ca186873939b3cc96404b02081439f7c62973a84bb11"
 };
